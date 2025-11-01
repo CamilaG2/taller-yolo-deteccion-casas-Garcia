@@ -1,0 +1,20 @@
+# --- Core YOLO / Deep Learning ---
+ultralytics>=8.0.120
+torch>=2.0.0
+torchvision>=0.15.0
+
+# --- Utilidades generales ---
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# --- API y despliegue ---
+fastapi>=0.110.0
+uvicorn>=0.30.0
+python-multipart>=0.0.6
+
+# --- Otros ---
+tqdm>=4.66.0
+PyYAML>=6.0
